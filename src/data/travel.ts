@@ -222,7 +222,41 @@ export const placesVisited: Place[] = [
       },
     ],
   },
-  { name: 'Germany', years: [2014] },
+  {
+    name: 'Germany',
+    years: [2014],
+    notes: [
+      {
+        slug: 'counting-change-in-the-dark',
+        title: 'Counting change in the dark',
+        year: 2014,
+        paragraphs: [
+          "One of my clearest memories of Hamburg is my dad trying to count out change in a bar so dark he couldn't see his own hands. We were at Dialog im Dunkeln, or Dialogue in the Dark, an exhibit my family had found on our trip.",
+          "Our guide, who was blind, led us through a garden, across a street, and into a bar, all in pitch darkness. In the garden, I remember how clearly I could smell the flowers. At the bar, my dad ordered a drink. I was too young to get one. When he had trouble sorting out the coins, our guide helped him count out the right amount by touch.",
+          "When we came back into the light, I was a little disappointed that I never got to see our guide's face. Their voice was what I'd been listening for the whole way through. Maybe that was part of the point.",
+          "If you're in Hamburg, I'd make time for it.",
+        ],
+        links: [
+          {
+            label: 'Dialog im Dunkeln at Dialoghaus Hamburg',
+            href: 'https://dialog-in-hamburg.de/dialog-im-dunkeln/',
+          },
+        ],
+      },
+      {
+        slug: 'the-ten-minute-water-run',
+        title: 'The ten-minute water run',
+        year: 2014,
+        paragraphs: [
+          "By the time we got to our hostel on our first night in Germany, we'd had a long train ride and run through all our water. My dad offered to go out and get some. We figured he'd be back in ten minutes.",
+          "Half an hour passed. My mom, my brother, and I were still waiting. We hadn't gotten local SIM cards yet, and all we knew was that my dad had his work BlackBerry. I remember trying to email him from my old Kindle, the one with the little physical keyboard, on the off chance his BlackBerry could get online. We were in a city we'd only just arrived in, it was dark out, and a quick trip for water was starting to feel like an awfully long time to be gone.",
+          "He finally made it back with the water. I think he'd lost his way. We were all relieved, and by then we were desperate for a drink. My mom took the first sip and immediately asked, in surprise, what he'd brought back.",
+          "Sparkling water. None of us liked it.",
+          "Back home, we were used to buying drinking water, so it took us until that moment to remember we could just drink from the tap. We did, and that was the end of our first evening's crisis. After that, we paid more attention to whether the tap water was drinkable when we got somewhere new. We also learned that sparkling water could take up a lot more of the grocery aisle than we were used to back home.",
+        ],
+      },
+    ],
+  },
   {
     name: 'Guatemala',
     years: [2026],
