@@ -498,7 +498,7 @@ export const placesVisited: Place[] = [
         paragraphs: [
           "We were at the station in Bern, planning to head toward Jungfrau. The weather looked bad, so we switched plans and decided to go toward the Matterhorn instead. Then that train was delayed. At first it was ten or fifteen minutes. Eventually it was over an hour. After everything we'd heard about Swiss trains, that was a surprise.",
           "A friend had posted photos of Rhine Falls on Facebook about a month earlier. I remembered them while we were standing there, so we took a train toward Zurich and went to see the falls. We also took a boat ride on Lake Zurich, which our Eurail passes covered on that trip.",
-          "It took bad summer weather and a Swiss train running more than an hour late to give us one of my favorite days in Switzerland.",
+          "It took unseasonably bad summer weather and a Swiss train running more than an hour late to give us one of my favorite days in Switzerland.",
         ],
         links: [
           { label: 'Visiting Rhine Falls', href: 'https://rheinfall.ch/en/' },
@@ -507,7 +507,24 @@ export const placesVisited: Place[] = [
       },
     ],
   },
-  { name: 'Taiwan', years: [2025] },
+  {
+    name: 'Taiwan',
+    years: [2025],
+    notes: [
+      {
+        slug: 'my-40-hour-new-years-eve',
+        title: "My 40-hour New Year's Eve",
+        year: 2025,
+        paragraphs: [
+          'I had a few days in Hong Kong with a friend before flying home to San Francisco. We had some time to spare, so I asked him if he felt like going to Taiwan. He worked for an airline, which made it easy for us to try our luck flying standby. We spent one night in Taipei and headed back to the airport the next day.',
+          "Airspace restrictions delayed our flight back to Hong Kong. I kept doing the math on my connection, and by the time we got back, check-in for my flight to San Francisco had already closed. The next West Coast flight I tried was full. There was a seat to New York, so I took the long way home.",
+          "I left Hong Kong in the early hours of December 31. After a long flight, I landed in New York and it was somehow still early in the morning on December 31. I had New Year's Eve plans with friends in San Francisco and a whole country left to cross.",
+          "I had an evening flight as a backup. I managed to get a seat on an earlier one and landed at SFO that afternoon. I went home to the South Bay, then headed straight back into San Francisco to meet my friends. By the time I got home again, it was January 1.",
+          "From midnight in Hong Kong to midnight in San Francisco, December 31 had lasted 40 hours. It all started because we'd had a little time to spare.",
+        ],
+      },
+    ],
+  },
   {
     name: 'Thailand',
     years: [2006, 2023],
