@@ -231,9 +231,9 @@ export const placesVisited: Place[] = [
         title: 'Counting change in the dark',
         year: 2014,
         paragraphs: [
-          "One of my clearest memories of Hamburg is my dad trying to count out change in a bar so dark he couldn't see his own hands. We were at Dialog im Dunkeln, or Dialogue in the Dark, an exhibit my family had found on our trip.",
-          "Our guide, who was blind, led us through a garden, across a street, and into a bar, all in pitch darkness. In the garden, I remember how clearly I could smell the flowers. At the bar, my dad ordered a drink. I was too young to get one. When he had trouble sorting out the coins, our guide helped him count out the right amount by touch.",
-          "When we came back into the light, I was a little disappointed that I never got to see our guide's face. Their voice was what I'd been listening for the whole way through. Maybe that was part of the point.",
+          "One of my clearest memories of Hamburg is my dad trying to count out change in a bar so dark he couldn't see his own hands. The bar was part of Dialog im Dunkeln, or Dialogue in the Dark, an exhibit my family had found on our trip.",
+          "Our guide, who was blind, took us through rooms set up as a garden, a street crossing, and a bar. It was pitch dark the whole way. In the garden, I remember how clearly I could smell the flowers. At the bar, my dad had trouble sorting out his coins, so our guide helped him count out the right amount by touch.",
+          "When we came back into the light, I was a little disappointed that I never got to see our guide's face. I'd spent the whole visit listening for their voice, and that's how I remember them.",
           "If you're in Hamburg, I'd make time for it.",
         ],
         links: [
